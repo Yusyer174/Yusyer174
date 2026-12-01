@@ -20,7 +20,7 @@
 | Repository | What to explore |
 | --- | --- |
 | [**NEXUS Agent Evaluation**](https://github.com/Yusyer174/Nexus-Agent-Evaluation) | Dependency-free Python evaluator for structured agent declarations. [Quickstart](https://github.com/Yusyer174/Nexus-Agent-Evaluation/blob/main/docs/TRY_IT.md) · [Tests](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/workflows/tests.yml) |
-| [**California Housing**](https://github.com/Yusyer174/house-prices-prediction-portfolio) | Reproducible educational ML baseline. [Model card](https://github.com/Yusyer174/house-prices-prediction-portfolio/blob/main/MODEL_CARD.md) · [Validation](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/43220651075) |
+| [**California Housing**](https://github.com/Yusyer174/house-prices-prediction-portfolio) | Reproducible educational ML baseline. [Model card](https://github.com/Yusyer174/house-prices-prediction-portfolio/blob/main/MODEL_CARD.md) · [Validation](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/46605800454) |
 | [**Portfolio source**](https://github.com/Yusyer174/Yusyer174.github.io) | Static Astro website with TypeScript, accessibility checks and deployment automation. [CI](https://github.com/Yusyer174/Yusyer174.github.io/actions) |
 
 [![NEXUS tests](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/workflows/tests.yml)
@@ -33,10 +33,19 @@
 
 ## Open-source contributions
 
-| Project | Contribution |
-| --- | --- |
-| [AI-Research-Agent #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2) | Citation-source isolation regression test |
-| [RepoHeart #107](https://github.com/OpenAgentHQ/repo-heart/pull/107) | Synthetic workflow-failure fixture |
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [Adaptive Agent Memory Research #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283) | Partial numerical recheck of public research tables; 14 input blobs and 45 paired contrasts | Submitted for review at the maintainer's invitation |
+| [Octop Memory #95](https://github.com/TencentCloud/octop-memory/pull/95) | Bilingual recall regression evaluation with synthetic examples | Pending review |
+| [AI-Research-Agent #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2) | Citation-source isolation regression test | Pending review |
+| [RepoHeart #107](https://github.com/OpenAgentHQ/repo-heart/pull/107) | Synthetic workflow-failure fixture | Pending review |
+
+These are submitted contributions, not claims of upstream acceptance, co-authorship or independent human verification. Each linked PR records its methods, validation scope and limitations.
+
+### Reproducible maintenance evidence
+
+- [California Housing #19](https://github.com/Yusyer174/house-prices-prediction-portfolio/pull/19) and [#18](https://github.com/Yusyer174/house-prices-prediction-portfolio/pull/18): sequential NumPy and pandas upgrades; [final CI](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/46605800454) passed 22 tests and reproduced all four statistical reports.
+- [NEXUS contributor history](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pulls?q=is%3Apr+is%3Amerged): five merged contributions from four external contributors; [cross-version review](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38) records a reported counterexample and follow-up tests. The follow-up remains open for review.
 
 I welcome constructive review, reproducible bug reports and focused contributions. See the [NEXUS contributor guide](https://github.com/Yusyer174/Nexus-Agent-Evaluation/blob/main/CONTRIBUTING.md), [open issues](https://github.com/Yusyer174/Nexus-Agent-Evaluation/issues?q=is%3Aissue+is%3Aopen) or [lab feedback thread](https://github.com/Yusyer174/Nexus-Agent-Evaluation/issues/8).
 
