@@ -26,6 +26,8 @@
 [![NEXUS tests](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/workflows/tests.yml)
 [![Portfolio deployment](https://github.com/Yusyer174/Yusyer174.github.io/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/Yusyer174/Yusyer174.github.io/actions/workflows/deploy.yml)
 
+[Detailed evidence register — verified results, contributions, CI and limitations](EVIDENCE.md)
+
 ## Current engineering work
 
 - [NEXUS #38](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38) — CLI error handling and independent cross-version review; open for review.
