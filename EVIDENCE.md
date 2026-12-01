@@ -1,0 +1,89 @@
+# Public engineering and research evidence register
+
+**Snapshot: 2026-12-01.** This is a dated index of public evidence, not a live dashboard. Follow the linked primary records for subsequent changes. Results are scoped to their cited revisions; separate runs, contributors and outcomes must not be added together as though they were one experiment. AI assistance is disclosed in the relevant work; this register itself is AI-assisted.
+
+## 1. External research and open-source contributions
+
+| Project | Status at snapshot | Evidence |
+| --- | --- | --- |
+| Adaptive Agent Memory Research | Merged, externally reproduced and credited | [PR #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283), [erratum PR #284](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/284), [CONTRIBUTORS](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/CONTRIBUTORS.md) |
+| AAMR cohort supplement | Fork draft, targeted reproduction passed; full CI incomplete | [Fork PR #2](https://github.com/Yusyer174/adaptive-agent-memory-research/pull/2), [targeted validation](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46626760888), [project CI](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46648306663) |
+| TencentCloud Octop Memory | Submitted; fork validation passed; upstream approval pending | [PR #95](https://github.com/TencentCloud/octop-memory/pull/95), [issue #85](https://github.com/TencentCloud/octop-memory/issues/85), [fork quality checks](https://github.com/Yusyer174/octop-memory/actions/runs/46623787925) |
+| RepoHeart | Submitted; upstream workflow authorization pending | [PR #107](https://github.com/OpenAgentHQ/repo-heart/pull/107), [CI follow-up](https://github.com/OpenAgentHQ/repo-heart/pull/107#issuecomment-7275661293) |
+| AI-Research-Agent | Submitted; upstream workflow authorization pending | [PR #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2), [validation report](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2#issuecomment-7108624256) |
+
+### AAMR accepted work
+
+- Reviewed public tables using separate Node.js code with OpenAI GPT-6.2 assistance, after seeing the published claims. Fourteen pinned inputs; 45 paired contrasts including 20 side-study Newcombe intervals; three two-seed t intervals, five difference-of-differences intervals, six seed correlations and seven supplemental bootstrap estimates.
+- Submitted revision `5d0856108547e7d0c34b6c0c5e57265da11826aa`; merged 2026-12-01 as `96f38a370d3a31a335dd47c70ab711a65e407879`.
+- Project-side clean clone on Windows with Node.js 24.13.0 reproduced the committed JSON and input hashes, exit 0. [Confirmation](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283#issuecomment-7310091622).
+- Two printed values corrected: exact McNemar p from 0.060 to 0.059; paired placebo-minus-none difference from -0.027 to -0.026. Substantive interpretation unchanged. The project separately recomputed 54 paired contrasts and found only these two rounding differences within that sweep. Its new regression test covers that scope.
+- [Published erratum](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/docs/11-research-laboratory/errata/2026-12-01-alfworld-ladder-r4-v6-d8-addendum-rounding.md). The erratum was merged as `c2e79e45f9f66be574e949390dec0688918728c0`.
+- Limits: not a blind review, independent human validation, agent-execution replication or paper co-authorship. Bootstrap estimates do not reproduce the original random stream. [Issue #261](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/261) remains open.
+
+### AAMR supplement
+
+Nine pinned blobs and 16 descriptive comparisons matched. The observed DS-HARD-1 population is 195 games; DS-HARD-2 shares 99 recorded games with it. DS-HARD-2 shares 49 with NEMO-FLOOR; 581 shared memory-arm cells in DS-HARD-1/NEMO-1 verify a denominator, not identity of memory sources. No new numerical discrepancy is claimed. The targeted clean-checkout run passed at `33b17d5a3ebb02527c69a26202bd9c846f9ac7c0`; README-only head `7152698cf3dfbe37e600b053b3ce3c806b226854` has project CI pending (7 of 13 jobs successful at snapshot). Keep separate from the merged contribution.
+
+### Octop Memory
+
+Synthetic bilingual negative/interrogative cases reveal unwanted recall even with zero off-project injections. A project contributor reproduced two known cases and requested per-case regression checks; these are implemented. The fork's make-all validation completed successfully for Python 3.12 and 3.13 (1,804 passed, 10 skipped, 2 expected failures per version). Known failures are not fixes; new negative regressions are checked. Upstream CI still requires action.
+
+## 2. NEXUS Agent Evaluation
+
+[Repository](https://github.com/Yusyer174/Nexus-Agent-Evaluation) · [Evaluation Lab](https://yusyer174.github.io/Nexus-Agent-Evaluation/)
+
+Scope: dependency-free evaluator for structured declarations; a passing declaration is not proof of actual runtime behavior or isolation.
+
+### Merged external contributions to NEXUS
+
+| Contributor | PR | Scope |
+| --- | --- | --- |
+| Arniedude5342 | [#16](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/16) | Reject duplicate JSON keys |
+| MohamedYasir-006 | [#20](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/20) | Duplicate evidence validation |
+| Aadithya-kl | [#26](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/26) | Exact CLI pass-rate boundaries |
+| Aadithya-kl | [#27](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/27) | Invalid UTF-8 CLI input |
+| jwalith4418-Mj | [#28](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/28) | Optional case metadata and required prediction lists |
+
+Five merged technical PRs from four external contributors; excludes automated dependency updates. Individual contributions do not imply employment or an ongoing team commitment.
+
+### Engineering milestones and limitations
+
+- [Lab V1.1 #18](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/18): merged; 254 parity scenarios and five browser-specific restrictions passed, with Chromium/Firefox smoke tests. [Lab link #19](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/19).
+- [Cross-version CLI #38](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38): open. External contributor reported a counterexample after testing six Python versions. Follow-up `39493d171a96058479d2ce78bc62cdeb611e8e37` passed seven workflows including [Python 3.10–3.14 tests](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/runs/46145800715). Final external review of follow-up not recorded.
+- [Community experiment #41](https://github.com/Yusyer174/Nexus-Agent-Evaluation/issues/41): open, no external result recorded. [PR #42](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/42) merged, adding standalone runner for six predefined comparisons. Maintainer CI is not external participation.
+- [Security scanning #35](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/35): merged; PR records four successful jobs and zero reported findings in [GitLab pipeline 3119786073](https://gitlab.com/nexus-open-source/nexus-agent-evaluation-oss/-/pipelines/3119786073). This is scoped scanning, not proof of security. Build-tool dependencies and full-history secret scanning were not covered; scheduled main scan activation not verified in this snapshot.
+- [TestPyPI preparation #34](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/34): workflow preparation merged, no package publication established by this evidence.
+- [OpenCode pilot #36](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/36): draft, experimental read-only integration, no production or autonomy claim.
+
+## 3. California Housing educational ML
+
+[Model card](https://github.com/Yusyer174/house-prices-prediction-portfolio/blob/main/MODEL_CARD.md) is the authoritative protocol and limitations reference.
+
+| Evaluation protocol | Model | R² | MAE (USD) | Evidence |
+| --- | --- | ---: | ---: | --- |
+| Historical random holdout | Linear regression | 0.616119 | 51,215.08 | [CI](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/43220651075) |
+| Geographic held-out cells | Linear regression | 0.618172 | 50,958.57 | [CI](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/46148453511) |
+| Development-only grouped CV | Random Forest | 0.648948 | 47,578.25 | [CI](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/46148760695) |
+| Development-only grouped CV | Gradient Boosting | 0.601424 | 50,763.68 | [Model card](https://github.com/Yusyer174/house-prices-prediction-portfolio/blob/main/MODEL_CARD.md) |
+| Development-only grouped CV | Linear regression | 0.557791 | 53,081.09 | [Model card](https://github.com/Yusyer174/house-prices-prediction-portfolio/blob/main/MODEL_CARD.md) |
+
+The Random Forest has 10.37% lower pooled MAE than linear regression on the same development folds; the 6,230 reserved rows were not scored by that comparison. [Exploratory diagnostics](https://github.com/Yusyer174/house-prices-prediction-portfolio/blob/main/docs/FOREST_DIAGNOSTICS.md) do not establish causal or fairness conclusions. Random-split, geographic and development-CV scores are not interchangeable. No independent final test of the selected nonlinear model or temporal validation established; no real-world pricing or financial use.
+
+[NumPy #19](https://github.com/Yusyer174/house-prices-prediction-portfolio/pull/19) and [pandas #18](https://github.com/Yusyer174/house-prices-prediction-portfolio/pull/18) merged. [Final CI](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/46605800454) completed successfully, including 22 unit tests.
+
+## 4. Professional portfolio
+
+[Website source](https://github.com/Yusyer174/Yusyer174.github.io) · [Website](https://yusyer174.github.io/) · [Profile](https://github.com/Yusyer174)
+
+[Portfolio PR #2](https://github.com/Yusyer174/Yusyer174.github.io/pull/2) merged at `4cd8eea80c4eb2dc0ea221b9da1b4fa1c33349c4` after [browser audit](https://github.com/Yusyer174/Yusyer174.github.io/actions/runs/46647683392) passed build, responsive, links and mobile/desktop Lighthouse checks. This verifies the pre-merge audit; live deployment of that revision is not confirmed by this record.
+
+## 5. Next acceptance gates
+
+- Submit AAMR cohort supplement separately after full validation; do not represent it as accepted yet.
+- Await review/authorization on Octop Memory, RepoHeart and AI-Research-Agent. Do not duplicate follow-up messages.
+- NEXUS #38: independent contributor review of latest corrections.
+- NEXUS #41: an external participant publicly reproduces the six comparisons.
+- Preserve exact revisions, limits, and credits. No claims of independent human work, universal safety, production readiness or authorship beyond the evidence.
+
+This register intentionally excludes private repositories, account information, email content, and internal experiments not backed by public evidence.
