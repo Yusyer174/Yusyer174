@@ -7,7 +7,7 @@
 | Project | Status at snapshot | Evidence |
 | --- | --- | --- |
 | Adaptive Agent Memory Research | Merged, externally reproduced and credited | [PR #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283), [erratum PR #284](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/284), [CONTRIBUTORS](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/CONTRIBUTORS.md) |
-| AAMR cohort supplement | Fork draft, targeted reproduction passed; full CI incomplete | [Fork PR #2](https://github.com/Yusyer174/adaptive-agent-memory-research/pull/2), [targeted validation](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46626760888), [project CI](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46648306663) |
+| AAMR cohort supplement | Fork draft; 11/13 jobs passed, two cancelled; selective rerun pending | [Fork PR #2](https://github.com/Yusyer174/adaptive-agent-memory-research/pull/2), [targeted validation](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46626760888), [project CI](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46648306663) |
 | TencentCloud Octop Memory | Submitted; fork validation passed; upstream approval pending | [PR #95](https://github.com/TencentCloud/octop-memory/pull/95), [issue #85](https://github.com/TencentCloud/octop-memory/issues/85), [fork quality checks](https://github.com/Yusyer174/octop-memory/actions/runs/46623787925) |
 | RepoHeart | Submitted; upstream workflow authorization pending | [PR #107](https://github.com/OpenAgentHQ/repo-heart/pull/107), [CI follow-up](https://github.com/OpenAgentHQ/repo-heart/pull/107#issuecomment-7275661293) |
 | AI-Research-Agent | Submitted; upstream workflow authorization pending | [PR #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2), [validation report](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2#issuecomment-7108624256) |
@@ -23,7 +23,7 @@
 
 ### AAMR supplement
 
-Nine pinned blobs and 16 descriptive comparisons matched. The observed DS-HARD-1 population is 195 games; DS-HARD-2 shares 99 recorded games with it. DS-HARD-2 shares 49 with NEMO-FLOOR; 581 shared memory-arm cells in DS-HARD-1/NEMO-1 verify a denominator, not identity of memory sources. No new numerical discrepancy is claimed. The targeted clean-checkout run passed at `33b17d5a3ebb02527c69a26202bd9c846f9ac7c0`; README-only head `7152698cf3dfbe37e600b053b3ce3c806b226854` has project CI pending (7 of 13 jobs successful at snapshot). Keep separate from the merged contribution.
+Nine pinned blobs and 16 descriptive comparisons matched. The observed DS-HARD-1 population is 195 games; DS-HARD-2 shares 99 recorded games with it. DS-HARD-2 shares 49 with NEMO-FLOOR; 581 shared memory-arm cells in DS-HARD-1/NEMO-1 verify a denominator, not identity of memory sources. No new numerical discrepancy is claimed. The targeted clean-checkout run passed at `33b17d5a3ebb02527c69a26202bd9c846f9ac7c0`; README-only head `7152698cf3dfbe37e600b053b3ce3c806b226854` completed the first project CI attempt with 11 of 13 jobs successful, two macOS LifeSim jobs cancelled (Python 3.13 and 3.14), and no failed jobs. The Linux Python 3.11 and 3.12 suites each reported 4,152 passed and 76 skipped. A selective rerun of the unsuccessful jobs was accepted on 2026-12-01; its outcome is not yet verified. Keep separate from the merged contribution.
 
 ### Octop Memory
 
