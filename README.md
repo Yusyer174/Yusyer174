@@ -35,12 +35,12 @@
 
 | Project | Contribution | Status |
 | --- | --- | --- |
-| [Adaptive Agent Memory Research #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283) | Partial numerical recheck of public research tables; 14 input blobs and 45 paired contrasts | Submitted for review at the maintainer's invitation |
+| [Adaptive Agent Memory Research #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283) | Partial numerical recheck of public research tables; 14 input blobs and 45 paired contrasts | Merged on 2026-12-01; credited in the [erratum](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/docs/11-research-laboratory/errata/2026-12-01-alfworld-ladder-r4-v6-d8-addendum-rounding.md) and [CONTRIBUTORS.md](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/CONTRIBUTORS.md) |
 | [Octop Memory #95](https://github.com/TencentCloud/octop-memory/pull/95) | Bilingual recall regression evaluation with synthetic examples | Pending review |
 | [AI-Research-Agent #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2) | Citation-source isolation regression test | Pending review |
 | [RepoHeart #107](https://github.com/OpenAgentHQ/repo-heart/pull/107) | Synthetic workflow-failure fixture | Pending review |
 
-These are submitted contributions, not claims of upstream acceptance, co-authorship or independent human verification. Each linked PR records its methods, validation scope and limitations.
+The merged AAMR contribution identified two rounding discrepancies, reproduced by the project in separate code; its substantive conclusions were unchanged. The other three submissions remain pending review. These records do not imply paper co-authorship, independent human verification, or replication of agent execution. Each linked PR records its methods, AI assistance where applicable, validation scope and limitations.
 
 ### Reproducible maintenance evidence
 
