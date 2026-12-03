@@ -38,11 +38,13 @@
 | Project | Contribution | Status |
 | --- | --- | --- |
 | [Adaptive Agent Memory Research #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283) | Partial numerical recheck of public research tables; 14 input blobs and 45 paired contrasts | Merged on 2026-12-01; credited in the [erratum](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/docs/11-research-laboratory/errata/2026-12-01-alfworld-ladder-r4-v6-d8-addendum-rounding.md) and [CONTRIBUTORS.md](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/CONTRIBUTORS.md) |
+| [AAMR #288](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/288) | Supplemental public-cohort and descriptive-count recheck | Open for maintainer review; [13/13 CI jobs](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/46683100346) |
+| [AAMR #297](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/297) | CPU-only per-unit comparison and repeat-disagreement checks | Open for maintainer review; [13/13 CI jobs](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/47135860245) |
 | [Octop Memory #95](https://github.com/TencentCloud/octop-memory/pull/95) | Bilingual recall regression evaluation with synthetic examples | Pending review |
 | [AI-Research-Agent #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2) | Citation-source isolation regression test | Pending review |
 | [RepoHeart #107](https://github.com/OpenAgentHQ/repo-heart/pull/107) | Synthetic workflow-failure fixture | Pending review |
 
-The merged AAMR contribution identified two rounding discrepancies, reproduced by the project in separate code; its substantive conclusions were unchanged. The other three submissions remain pending review. These records do not imply paper co-authorship, independent human verification, or replication of agent execution. Each linked PR records its methods, AI assistance where applicable, validation scope and limitations.
+The merged AAMR contribution identified two rounding discrepancies, reproduced by the project in separate code; its substantive conclusions were unchanged. The five other upstream submissions remain open for review; the two AAMR follow-ups passed CI and are no longer drafts. Successful CI is not maintainer acceptance. These records do not imply paper co-authorship, independent human verification, or replication of agent execution. Each linked PR records its methods, AI assistance where applicable, validation scope and limitations.
 
 ### Reproducible maintenance evidence
 
