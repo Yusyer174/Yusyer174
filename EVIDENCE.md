@@ -1,10 +1,10 @@
 # Public engineering and research evidence register
 
-**Snapshot: 2026-12-03.** This is a dated index of public evidence, not a live dashboard. Follow the linked primary records for subsequent changes. Results are scoped to their cited revisions; separate runs, contributors and outcomes must not be added together as though they were one experiment. AI assistance is disclosed in the relevant work; this register itself is AI-assisted.
+**Status checked: 2026-12-06.** Earlier dated validation entries are retained as history. This is a dated index of public evidence, not a live dashboard. Follow the linked primary records for subsequent changes. Results are scoped to their cited revisions; separate runs, contributors and outcomes must not be added together as though they were one experiment. AI assistance is disclosed in the relevant work; this register itself is AI-assisted.
 
 ## 1. External research and open-source contributions
 
-| Project | Status at snapshot | Evidence |
+| Project | Status checked 2026-12-06 | Evidence |
 | --- | --- | --- |
 | Adaptive Agent Memory Research | Merged, externally reproduced and credited | [PR #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283), [erratum PR #284](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/284), [CONTRIBUTORS](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/CONTRIBUTORS.md) |
 | AAMR cohort supplement | Merged 2026-12-04; 13/13 upstream jobs passed before merge | [Upstream PR #288](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/288), [completed CI](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/46683100346), [Fork PR #2](https://github.com/Yusyer174/adaptive-agent-memory-research/pull/2), [targeted validation](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46626760888), [project CI](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46648306663) |
@@ -12,6 +12,7 @@
 | AAMR trajectory viewer | Merged 2026-12-04; maintainer reran 22 focused tests on updated head | [PR #302](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/302), [maintainer verification](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/302#issuecomment-7415356032) |
 | AAMR final-interval recheck | Merged 2026-12-04; 180 numerical matches at published precision across 12 contrasts | [PR #303](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/303), [maintainer verification](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/303#issuecomment-7414792434), [final-head CI](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/47354454934) |
 | TencentCloud Octop Memory | Merged into develop 2026-12-04; fork validation passed; maintainer verified guards | [PR #95](https://github.com/TencentCloud/octop-memory/pull/95), [issue #85](https://github.com/TencentCloud/octop-memory/issues/85), [latest fork quality checks](https://github.com/Yusyer174/octop-memory/actions/runs/47062505415) |
+| AAMR ANL9 fixture correction | Draft submitted; exact diagnostic patch verified, frozen-file amendment and review pending | [Issue #312](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/312), [PR #314](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/314) |
 | RepoHeart | Submitted; upstream workflow authorization pending | [PR #107](https://github.com/OpenAgentHQ/repo-heart/pull/107), [CI follow-up](https://github.com/OpenAgentHQ/repo-heart/pull/107#issuecomment-7275661293) |
 | AI-Research-Agent | Submitted; upstream workflow authorization pending | [PR #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2), [validation report](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2#issuecomment-7108624256) |
 
@@ -59,7 +60,7 @@ Five merged technical PRs from four external contributors; excludes automated de
 ### Engineering milestones and limitations
 
 - [Lab V1.1 #18](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/18): merged; 254 parity scenarios and five browser-specific restrictions passed, with Chromium/Firefox smoke tests. [Lab link #19](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/19).
-- [Cross-version CLI #38](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38): open. External contributor reported a counterexample after testing six Python versions. Follow-up `39493d171a96058479d2ce78bc62cdeb611e8e37` passed seven workflows including [Python 3.10–3.14 tests](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/runs/46145800715). Final external review of follow-up not recorded.
+- [Cross-version CLI #38](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38): merged on 5 December 2026 (UTC). External contributor reported a counterexample after testing six Python versions. Follow-up `39493d171a96058479d2ce78bc62cdeb611e8e37` passed seven workflows including [Python 3.10–3.14 tests](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/runs/46145800715). Final external review of follow-up not recorded.
 - [Community experiment #41](https://github.com/Yusyer174/Nexus-Agent-Evaluation/issues/41): open, no external result recorded. [PR #42](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/42) merged, adding standalone runner for six predefined comparisons. Maintainer CI is not external participation.
 - [Security scanning #35](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/35): merged; PR records four successful jobs and zero reported findings in [GitLab pipeline 3119786073](https://gitlab.com/nexus-open-source/nexus-agent-evaluation-oss/-/pipelines/3119786073). This is scoped scanning, not proof of security. Build-tool dependencies and full-history secret scanning were not covered; scheduled main scan activation not verified in this snapshot.
 - [TestPyPI preparation #34](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/34): workflow preparation merged, no package publication established by this evidence.
@@ -90,8 +91,8 @@ The Random Forest has 10.37% lower pooled MAE than linear regression on the same
 ## 5. Next acceptance gates
 
 - AAMR #288 and #297: merged on 2026-12-04 after 13/13 CI jobs each. Issues #169 and #261 remain open for further work.
-- Await review/authorization on Octop Memory, RepoHeart and AI-Research-Agent. Do not duplicate follow-up messages.
-- NEXUS #38: independent contributor review of latest corrections.
+- Octop Memory #95 merged; two known negative-recall failures remain. RepoHeart and AI-Research-Agent still await upstream workflow authorization. Do not duplicate follow-ups.
+- NEXUS #38: merged; final independent review of the follow-up was not recorded. #47 awaits compatibility acceptance and independent review.
 - NEXUS #41: an external participant publicly reproduces the six comparisons.
 - Preserve exact revisions, limits, and credits. No claims of independent human work, universal safety, production readiness or authorship beyond the evidence.
 
@@ -110,3 +111,12 @@ These are accepted contributions, not evidence of paper co-authorship, productio
 
 - [#302](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/302) merged with a synthetic trajectory fixture. The maintainer reran 22 tests at the updated head; the fixture distinguishes explicitly empty from unrecorded shown memory. The later [CI attempt](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/47356626976) recorded 12 successful jobs and one cancelled macOS Python 3.13 LifeSim job, not 13 successful jobs. The viewer scope is the fixture contract; calibrated noise remains open in [#169](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/169).
 - [#303](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/303) merged a CPU-only verification of the published final intervals and floor-plan sensitivity. The maintainer reproduced four pinned Git blobs and all 180 scalar comparisons across 12 contrasts at published precision; final-head CI had 13 successful jobs. Intermediate stopping decisions and private logs remain outside this recheck's scope. [#261](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/261) remains open.
+
+## Maintainer integration and collaboration update — 2026-12-06
+
+- #38 merged at `ff9916a3b073f6e04d4b17aa272fde9defa1e021`; seven main workflows succeeded.
+- #48 merged at `03491d6da83d54b520c7b758310afb6615927b8b`; seven main workflows passed, including [Chromium](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/runs/47582985800/job/145871485487). Issue #29 closed completed.
+- #47 at `5135316de80343a3284c6b38bb48d99a2bf39e38`: draft, seven workflows, 18 successful jobs and one intentionally skipped deployment. [Lab](https://github.com/Yusyer174/Nexus-Agent-Evaluation/actions/runs/47583030128/job/145871624499) verified 275 parity scenarios and real Chromium interaction. Not a release or independent approval.
+- [AAMR #312](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/312#issuecomment-7450692914): the project assistant confirmed the fixture defect and requested a test-only PR. [Draft #314](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/314) preserves the frozen configuration; amendment and acceptance remain with maintainers. Earlier local focused regression passed with and without forced record reordering; expanded suite detected the unchanged digest requirement. This is not a passed full upstream suite.
+- [#169 proposal](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/169#issuecomment-7456857628): 729 synthetic classifier patterns plus controls; calibration is not established. [#261 proposal](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/261#issuecomment-7456858260): four compatible nested-stage witnesses from four pinned public files. They are not historical interim estimates. Both await review.
+- Six merged upstream PRs, three open upstream PRs, and five received merged PRs from four external accounts remain separate counts. No new volunteer trial results were found in #8, #39 or #41 before this update. No authorship, adoption or employment claim.

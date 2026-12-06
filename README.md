@@ -30,7 +30,9 @@
 
 ## Current engineering work
 
-- [NEXUS #38](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38) — CLI error handling and independent cross-version review; open for review.
+- [NEXUS #38](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38) — CLI error handling and cross-version contributor review; merged, seven main workflows passed.
+- [NEXUS #48](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/48) — blocking Chromium UI smoke test in CI; merged and verified on main.
+- [NEXUS #47](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/47) — stricter input contract; draft, seven workflows and real-browser smoke passed at `5135316`. Compatibility and acceptance remain pending.
 - [NEXUS #36](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/36) — experimental read-only integration pilot; draft, not a production capability.
 
 ## Open-source contributions
@@ -43,15 +45,18 @@
 | [AAMR #302](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/302) | Terminal viewer with an explicit synthetic trajectory fixture | Merged on 2026-12-04; [maintainer reran 22 focused tests](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/302#issuecomment-7415356032) |
 | [AAMR #303](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/303) | Recheck of final intervals and floor-plan sensitivity from public tables | Merged on 2026-12-04; [maintainer reproduced 180 numerical comparisons](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/303#issuecomment-7414792434) |
 | [Octop Memory #95](https://github.com/TencentCloud/octop-memory/pull/95) | Bilingual recall regression evaluation with synthetic examples and per-case guards | Merged into develop on 2026-12-04; [maintainer verification](https://github.com/TencentCloud/octop-memory/pull/95#issuecomment-7405472439) |
+| [AAMR #314](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/314) | Reproduced intermittent ANL9 test defect; matched-record fixture correction | Draft submitted 2026-12-06; frozen-file amendment and upstream review pending ([issue #312](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/312)) |
 | [AI-Research-Agent #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2) | Citation-source isolation regression test | Pending review |
 | [RepoHeart #107](https://github.com/OpenAgentHQ/repo-heart/pull/107) | Synthetic workflow-failure fixture | Pending review |
 
-The merged AAMR contribution identified two rounding discrepancies, reproduced by the project in separate code; its substantive conclusions were unchanged. Six upstream PRs have been merged (five in AAMR and one in Octop Memory); two other upstream submissions remain open for review. The synthetic viewer had 22 focused tests reproduced by the maintainer. The final-interval recheck covers 12 contrasts and 180 scalar comparisons at published precision; it does not reconstruct the sequential stopping path. Octop's fork CI passed; the maintainer separately verified the per-case regression guards. The two known recall failures remain unresolved. These records do not imply paper co-authorship, independent human verification of all work, or replication of agent execution. Each linked PR records its methods, AI assistance where applicable, validation scope and limitations.
+The merged AAMR contribution identified two rounding discrepancies, reproduced by the project in separate code; its substantive conclusions were unchanged. Six upstream PRs have been merged (five in AAMR and one in Octop Memory); three other upstream submissions remain open for review (status checked 2026-12-06). The synthetic viewer had 22 focused tests reproduced by the maintainer. The final-interval recheck covers 12 contrasts and 180 scalar comparisons at published precision; it does not reconstruct the sequential stopping path. Octop's fork CI passed; the maintainer separately verified the per-case regression guards. The two known recall failures remain unresolved. These records do not imply paper co-authorship, independent human verification of all work, or replication of agent execution. Each linked PR records its methods, AI assistance where applicable, validation scope and limitations.
+
+Current research proposals: [Rung 0 descriptive flip rule and synthetic fixture](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/169#issuecomment-7456857628) and [nested-stage identifiability recheck](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/261#issuecomment-7456858260). Both await methodological review; neither establishes calibration or reconstructs the historical sequence.
 
 ### Reproducible maintenance evidence
 
 - [California Housing #19](https://github.com/Yusyer174/house-prices-prediction-portfolio/pull/19) and [#18](https://github.com/Yusyer174/house-prices-prediction-portfolio/pull/18): sequential NumPy and pandas upgrades; [final CI](https://github.com/Yusyer174/house-prices-prediction-portfolio/actions/runs/46605800454) passed 22 tests and reproduced all four statistical reports.
-- [NEXUS contributor history](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pulls?q=is%3Apr+is%3Amerged): five merged contributions from four external contributors; [cross-version review](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38) records a reported counterexample and follow-up tests. The follow-up remains open for review.
+- [NEXUS contributor history](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pulls?q=is%3Apr+is%3Amerged): five merged contributions from four external contributors; [cross-version review](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/38) records a reported counterexample and follow-up tests. The follow-up was merged; no final independent approval of the follow-up is recorded.
 
 I welcome constructive review, reproducible bug reports and focused contributions. See the [NEXUS contributor guide](https://github.com/Yusyer174/Nexus-Agent-Evaluation/blob/main/CONTRIBUTING.md), [open issues](https://github.com/Yusyer174/Nexus-Agent-Evaluation/issues?q=is%3Aissue+is%3Aopen) or [lab feedback thread](https://github.com/Yusyer174/Nexus-Agent-Evaluation/issues/8).
 
