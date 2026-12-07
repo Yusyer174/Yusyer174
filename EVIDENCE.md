@@ -2,6 +2,17 @@
 
 **Status checked: 2026-12-07.** Earlier dated validation entries are retained as history. This is a dated index of public evidence, not a live dashboard. Follow the linked primary records for subsequent changes. Results are scoped to their cited revisions; separate runs, contributors and outcomes must not be added together as though they were one experiment. AI assistance is disclosed in the relevant work; this register itself is AI-assisted.
 
+## Contents
+
+- [External research and open-source contributions](#1-external-research-and-open-source-contributions)
+- [NEXUS Agent Evaluation](#2-nexus-agent-evaluation)
+- [California Housing educational ML](#3-california-housing-educational-ml)
+- [Professional portfolio](#4-professional-portfolio)
+- [Next acceptance gates](#5-next-acceptance-gates)
+- [Dated maintainer and integration checkpoints](#maintainer-acceptance--2026-12-04)
+
+Use the linked pull requests, issues and workflow runs as the primary evidence. This register is a curated index; it does not replace the source records or imply that historical checks apply to newer commits.
+
 ## 1. External research and open-source contributions
 
 | Project | Status checked 2026-12-07 | Evidence |
