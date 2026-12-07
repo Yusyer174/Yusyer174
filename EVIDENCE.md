@@ -4,7 +4,7 @@
 
 ## 1. External research and open-source contributions
 
-| Project | Status checked 2026-12-06 | Evidence |
+| Project | Status checked 2026-12-07 | Evidence |
 | --- | --- | --- |
 | Adaptive Agent Memory Research | Merged, externally reproduced and credited | [PR #283](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/283), [erratum PR #284](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/284), [CONTRIBUTORS](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/main/CONTRIBUTORS.md) |
 | AAMR cohort supplement | Merged 2026-12-04; 13/13 upstream jobs passed before merge | [Upstream PR #288](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/288), [completed CI](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/46683100346), [Fork PR #2](https://github.com/Yusyer174/adaptive-agent-memory-research/pull/2), [targeted validation](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46626760888), [project CI](https://github.com/Yusyer174/adaptive-agent-memory-research/actions/runs/46648306663) |
@@ -17,6 +17,8 @@
 | AAMR PMLab byte provenance | Merged 2026-12-06; dated amendments record CRLF-normalized receipt digests without editing frozen files or results | [PR #319](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/319), [issue #317 closed](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/317) |
 | AAMR ANL9 fixture correction | User-authored matched-record test fix and maintainer-owned frozen-file amendment; both PR records share one merge commit | [PR #314](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/314), [maintainer amendment #327](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/327), [issue #312 closed](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/312) |
 | AAMR #320 converter | Draft opened 2026-12-07; pinned #297 adapter, explicit sidecar, 18 focused tests and synthetic-only fixture; hosted CI 13/13 successful | [Draft PR #331](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/331), [issue #320](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/320) |
+| AAMR whole-bank random control | Draft opened 2026-12-07; opt-in deterministic full-bank sampling matched against the actual tokenizer; hosted CI 13/13 successful; local full task check pending; no measurement claimed | [Draft PR #332](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/332), [issue #167](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/167) |
+| AAMR conservative failure tags | Draft opened 2026-12-07; CPU-only rules and synthetic tests; hosted CI 13/13 successful; no raw episode review or causal/calibrated classifier claimed; local full task check pending | [Draft PR #333](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/333), [issue #177](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/177) |
 | RepoHeart | Submitted; upstream workflow authorization pending | [PR #107](https://github.com/OpenAgentHQ/repo-heart/pull/107), [CI follow-up](https://github.com/OpenAgentHQ/repo-heart/pull/107#issuecomment-7275661293) |
 | AI-Research-Agent | Submitted; upstream workflow authorization pending | [PR #2](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2), [validation report](https://github.com/hemanthkumar1012/AI-Research-Agent/pull/2#issuecomment-7108624256) |
 
@@ -98,11 +100,11 @@ The Random Forest has 10.37% lower pooled MAE than linear regression on the same
 
 - AAMR #288 and #297: merged on 2026-12-04 after 13/13 CI jobs each. Issues #169 and #261 remain open for further work.
 - AAMR #172 now has the frozen 140-game `valid_seen` roster and `--none-only` runner from #322. A block and replicate still need maintainer assignment; no episodes have been run.
-- AAMR #331: hosted CI is now 13/13 successful; keep the PR draft until `python tasks.py check` is run locally. No ALFWorld or real-run conversion is claimed.
+- AAMR #331, #332 and #333: each hosted CI run is 13/13 successful. Keep all three drafts until `python tasks.py check` is run locally and the maintainer reviews them. #332 is an instrument only; request and receive a cell assignment through #179 before any experiment. #333 uses synthetic fixtures only; no real episode logs were reviewed.
 - Octop Memory #95 merged; two known negative-recall failures remain. Fork PR #2 stays a validation-only draft pending a response to the upstream #85 scope question; its `pull_request_target` startup failures have no recorded jobs to diagnose.
 - RepoHeart #107 and AI-Research-Agent #2 still await upstream review/workflow authorization. Do not duplicate follow-ups.
 - NEXUS #38, #46 and #48 merged; #47 remains a draft pending the compatibility/versioning decision.
-- NEXUS #41: an external participant publicly reproduces the six comparisons.
+- NEXUS #41: still open with no external participant results recorded at this check; PR #42 provides a maintainer-side runner, and maintainer CI is not independent participation.
 - Preserve exact revisions, limits, and credits. No claims of independent human work, universal safety, production readiness or authorship beyond the evidence.
 
 This register intentionally excludes private repositories, account information, email content, and internal experiments not backed by public evidence.
