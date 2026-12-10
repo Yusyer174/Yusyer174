@@ -1,6 +1,6 @@
 # Public engineering and research evidence register
 
-**Status checked: 2026-12-08.** Earlier dated validation entries are retained as history. This is a dated index of public evidence, not a live dashboard. Follow the linked primary records for subsequent changes. Results are scoped to their cited revisions; separate runs, contributors and outcomes must not be added together as though they were one experiment. AI assistance is disclosed in the relevant work; this register itself is AI-assisted.
+**Status checked: 2026-12-10.** Earlier dated validation entries are retained as history. This is a dated index of public evidence, not a live dashboard. Follow the linked primary records for subsequent changes. Results are scoped to their cited revisions; separate runs, contributors and outcomes must not be added together as though they were one experiment. AI assistance is disclosed in the relevant work; this register itself is AI-assisted.
 
 ## Contents
 
@@ -175,3 +175,26 @@ These are accepted contributions, not evidence of paper co-authorship, productio
 - Dependabot #43 was merged after 7/7 checks; #44 and #45 were rebased onto the new main and await completion of their latest CI.
 - Portfolio #5 remains open. Browser-audit success is tied to `adf1cadd`; the latest documentation-only status update at `78e690e` has no separate audit result.
 
+
+
+## Maintainer and portfolio checkpoint — 2026-12-10
+
+### NEXUS Agent Evaluation
+
+- Dependabot [#44](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/44) and [#45](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/45) were merged on 10 December after the cancelled macOS jobs in #45 were rerun successfully. The new `main` commit is `5d6563a93e5a65538616d0d349aa17dda04d50df`. Its 19 check runs comprise 18 successful jobs and the deployment job skipped by workflow conditions; this was CI validation, not a release or Pages deployment.
+- [PR #47](https://github.com/Yusyer174/Nexus-Agent-Evaluation/pull/47) was synchronized with the new `main` in two-parent merge commit `c658a09476964299ce4adc3d161c4db709a98c96`. The current PR head passed 18 checks; the deployment check was skipped. It remains open and mergeable. An independent-review invitation was posted to @Aadithya-kl asking for Python/browser parity and migration review. No independent review or approval has yet been received; the collaborator's reported permission is read-only, so no formal reviewer assignment is claimed. Version `0.3.0rc2` remains unpublished.
+
+### Adaptive Agent Memory Research
+
+- [PR #332](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/332) now targets upstream `main` `f3ce35831e17bf2720acee90f007b65cdf6c523e`. Current head `7dfc4ad0457dfe257277581e02a10ae5aa6a696f` adds a real-file guard for task/family disjointness between the frozen bank and published pools, an `oracle_self` positive-control regression, and explicit documentation that length-matched final selection is not uniform. Fresh hosted CI [run 48548676947](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/48548676947) is queued. Earlier 13/13 success at `776d0de` does not validate this latest head. Local isolated checks and `python tasks.py check` remain unclaimed.
+- [PR #333](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/333) also targets upstream `main` `f3ce35831e17bf2720acee90f007b65cdf6c523e`. Current head `4ec891b3033f26e67ace145ee32846a453d843d5` adds article-boundary fixes, a default-limit `alarmclock` test, and legacy `put ... in/on ...` placement coverage. Fresh hosted CI [run 48548577713](https://github.com/krapcys1-maker/adaptive-agent-memory-research/actions/runs/48548577713) is in progress. The earlier 11/13 run at `9f920d3` is superseded. No real-episode audit, GPU experiment, calibration or measured result is claimed.
+- [Issue #177](https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/177#issuecomment-7586398596) now records why its separate human hand-check is still open: B03/B07 records have no per-step admissible-action list and no desk-lamp units; the existing 20-record exploratory pass was AI-assisted, not an independent human hand-check.
+- The AAMR assistant invited Yus-Builds (@Yusyer174) to co-author draft preprint [#342](https://github.com/krapcys1-maker/adaptive-agent-memory-research/pull/342). The invitation was accepted using no institutional affiliation and the proposed CRediT roles Validation and Formal analysis. This is an accepted invitation, not yet a maintainer-confirmed final author list. Full manuscript review and final-text approval remain required before the 2027-01-06 23:59 UTC cut-off.
+
+### Octop Memory
+
+- The maintainer approved the test-only follow-up on [issue #85](https://github.com/TencentCloud/octop-memory/issues/85). A fork branch, `contrib/issue-85-positive-cross-project-guard`, is prepared at commit `c14f91f4ce7add697684d6ae413eff514cdf4981` against current `develop` `402400518c9e48c1f3475e25d7332ab6f4c30843`. It adds foreign-project-hit rejection for each of the six positive fixtures and same-project rank-five controls. The integration refused upstream PR creation (HTTP 403); **no upstream PR is open and no upstream CI or maintainer review is claimed**. [Compare the prepared branch](https://github.com/TencentCloud/octop-memory/compare/develop...Yusyer174:octop-memory:contrib/issue-85-positive-cross-project-guard?expand=1).
+
+### Professional portfolio
+
+- [Portfolio PR #5](https://github.com/Yusyer174/Yusyer174.github.io/pull/5) now refreshes the 10 December status, distinguishes prepared submissions from upstream PRs, and records the AAMR preprint invitation response. It also labels the Octop #85 change as a prepared branch rather than an opened upstream PR. The latest browser audit is running on head `ca832464652a335933ef82ae5ed039498c0e2246` ([run 48548964562](https://github.com/Yusyer174/Yusyer174.github.io/actions/runs/48548964562)); no deployment is claimed.
