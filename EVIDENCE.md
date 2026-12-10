@@ -193,7 +193,7 @@ These are accepted contributions, not evidence of paper co-authorship, productio
 
 ### Octop Memory
 
-- The maintainer approved the test-only follow-up on [issue #85](https://github.com/TencentCloud/octop-memory/issues/85). A fork branch, `contrib/issue-85-positive-cross-project-guard`, is prepared at commit `9dc533809fb0942856b60e41de01a73e7dc5dc94` against current `develop` `402400518c9e48c1f3475e25d7332ab6f4c30843`. It adds foreign-project-hit rejection for each of the six positive fixtures and same-project rank-five controls. The integration refused upstream PR creation (HTTP 403); **no upstream PR is open and no upstream CI or maintainer review is claimed**. [Compare the prepared branch](https://github.com/TencentCloud/octop-memory/compare/develop...Yusyer174:octop-memory:contrib/issue-85-positive-cross-project-guard?expand=1).
+- The maintainer approved the test-only follow-up on [issue #85](https://github.com/TencentCloud/octop-memory/issues/85). Fork branch `contrib/issue-85-positive-cross-project-guard` is at `9dc533809fb0942856b60e41de01a73e7dc5dc94` against current `develop` `402400518c9e48c1f3475e25d7332ab6f4c30843`; fork-only Draft [validation PR #3](https://github.com/Yusyer174/octop-memory/pull/3) targets a base branch pinned to that upstream commit. It adds foreign-project-hit rejection for each of the six positive fixtures and same-project rank-five controls. Fork CI for Python 3.12 and 3.13 is queued; no CI result is claimed yet. The integration refused upstream PR creation and upstream issue commenting (HTTP 403); **no upstream PR is open and no upstream review is claimed**.
 
 ### Professional portfolio
 
