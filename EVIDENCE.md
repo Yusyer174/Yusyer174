@@ -244,7 +244,7 @@ These are accepted contributions, not evidence of paper co-authorship, productio
 
 ### Portfolio and profile
 
-- The professional portfolio's [PR #6](https://github.com/Yusyer174/Yusyer174.github.io/pull/6) is being refreshed to reflect both merged AAMR contributions. The earlier exact-head audit [run 49028026784](https://github.com/Yusyer174/Yusyer174.github.io/actions/runs/49028026784) passed on its previous portfolio commit; a fresh audit is required for the new update. No merge or Pages deployment is claimed in this checkpoint.
+- The professional portfolio's [PR #6](https://github.com/Yusyer174/Yusyer174.github.io/pull/6) merged on 2026-12-13 as [bba2501](https://github.com/Yusyer174/Yusyer174.github.io/commit/bba250122ba5ecfc6381b6b98f45e945926b3822), refreshing the external-contribution status for AAMR #332 and #333. Its exact-head browser audit [run 49077479390](https://github.com/Yusyer174/Yusyer174.github.io/actions/runs/49077479390) completed successfully before merge. The GitHub Pages build/deploy workflow [run 49077663224](https://github.com/Yusyer174/Yusyer174.github.io/actions/runs/49077663224) also completed successfully on the merge commit. A separate post-push browser audit [run 49077663251](https://github.com/Yusyer174/Yusyer174.github.io/actions/runs/49077663251) is still in progress at this checkpoint; no result is claimed for that run.
 - This evidence-register update and the profile README contribution count are documentation-only. They report twelve merged AAMR pull requests and thirteen accepted upstream contribution outcomes across AAMR and Octop Memory, while retaining the distinction between merged test/tooling contributions and measured research results.
 
 ### Other open contributions
